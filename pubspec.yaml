@@ -1,0 +1,15 @@
+name: marakem
+description: مراكم - ذاكر وابطل تسويف
+publish_to: none
+version: 0.3.0+1
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.0
+  wakelock_plus: ^1.2.0
+flutter:
+  uses-material-design: true
